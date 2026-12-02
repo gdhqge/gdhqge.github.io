@@ -17,3 +17,5 @@ JavaScript 常常被戏称为一门偶然成功的玩具语言。而实际上，
 — 黄玄，Facebook 软件工程师（编程语言、JS 引擎、前端基础设施）、中文前端社区活跃成员。
 https://wwapp.lanzouw.com/iOfnB4i6k0ze
 密码:ggkz
+https://wwapp.lanzouw.com/iMMyA4i6rjdi
+密码:c51g
